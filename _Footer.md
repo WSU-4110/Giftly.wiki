@@ -1,0 +1,1 @@
+Sprint Plans, Sprint Retrospectives, Backlogs, and Scrum Meeting Documentations will be found on this wiki!
