@@ -12,6 +12,3 @@ Giftly Members:
 * Matt
 
 Technology stack used to develop the application: 
-
-Sprint Plans, Sprint Retrospectives, Backlogs, and Scrum Meeting Documentations will be found on this wiki!
-
