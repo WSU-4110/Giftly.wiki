@@ -8,7 +8,7 @@ Giftly Members:
 * Cayden
 * Luis
 * Noura
-* Hannah
+* Hanna
 * Matt
 
 Technology stack used to develop the application: 
