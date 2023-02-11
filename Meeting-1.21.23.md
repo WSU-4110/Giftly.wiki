@@ -11,7 +11,6 @@ Cayden, Luis, Hanna, Noura, Matthew
 * 	Timeline?
 
 **Action Items:**
-
 * Cayden: Develop Functionality Diagram Deadline: Sunday afternoon, Write Elevator pitch for prese intro, and timeline
 * Luis: Finish Prototype Slides (6, 7, 8) and prep for prese, help with UI Prototype
 * Hanna: Building the prototype UI/UX , Finish Team/Outline Slides () and prep for prese 
