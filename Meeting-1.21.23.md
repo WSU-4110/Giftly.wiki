@@ -19,47 +19,49 @@ Cayden, Luis, Hanna, Noura, Matthew
 * Matthew: Prep Languages Slide and prep for prese, explore backend options
 
 **Discussion:**
-•	T* ech Stack (slide) potential
-* o	UI Framework
-* 	Jetpack Compose
-* 	Android UI
-* o	Languages
-* 	Java
-* 	Kotlin?
-* o	Automation
-* 	Gradle+
-* o	Dev Platform
-* 	Android Studio+
-* o	Database Management System
-* 	MySQL
-* o	Backend
-* 	Framework such as Node.js, Express.js, Flask, or Django?
-* o	Source Control
-* 	Git
-* o	Project Management Tool - assign tasks to team members, and manage deadlines
-* 	Jira?
-* o	Containerization
-* 	Docker 
-* •	Team Roles
-* o	Cayden
-* 	Database Engineer
-* 	Backends Engineer
-* o	Luis:
-* 	Front End Engineer
-* 	Back End Flex
-* o	Hanna
-* 	UI Design
-* 	Front End-
-* o	Noura
-* 	UI Design
-* 	Front End
-* o	Matthew:
-* 	Main Backend Engineer
-* •	In Person Meeting Locations
-* o	Mardigian Library
-* 4901 Evergreen Road
- Dearborn, MI 48128, USA
-* Engineering Building at UMD
+* Tech Stack (slide) potential
+* UI Framework
+* Jetpack Compose
+* Android UI
+* Languages
+* Java
+* Kotlin?
+* Automation
+* Gradle+
+* Dev Platform
+* Android Studio+
+* Database Management System
+* MySQL
+* Backend
+* Framework such as Node.js, Express.js, Flask, or Django?
+* Source Control
+* Git
+* Project Management Tool - assign tasks to team members, and manage deadlines
+* Jira?
+* Containerization
+* Docker 
+
+**Team Roles**
+* Cayden 
+        Database Engineer
+        Backends Engineer
+* Luis:
+	Front End Engineer
+	Back End Flex
+* Hannah:
+	UI Design
+	Front End-
+* Noura:
+	UI Design
+	Front End
+* Matthew:
+* 	Main Backend Engineer
+
+**In Person Meeting Locations**
+Mardigian Library
+4901 Evergreen Road
+Dearborn, MI 48128, USA
+Engineering Building at UMD
 
 
 **Next Steps: **
