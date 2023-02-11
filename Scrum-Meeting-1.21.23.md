@@ -1,10 +1,10 @@
 Giftly Meeting Minutes
 January 21, 2022
 
-**Attendance:**
+Attendance:
 Cayden, Luis, Hanna, Noura, Matthew
 
-**Meeting Goals:**
+Meeting Goals:
 * 	Determine Tech Stack/Tools?
 * 	Assign Official Roles
 * 	Discuss Presentation/Assign slides.
