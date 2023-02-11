@@ -66,7 +66,7 @@ Cayden, Luis, Hanna, Noura, Matthew
 
 **Next Steps: **
 
-What the app needs to do: 
+**What the app needs to do: **
 * Simple and Intuitive Navigation: The app should have a clear and simple navigation structure, with a minimal number of screens and menus.
 * Anonymity feature: The app should have an anonymity feature that can be turned on or off when creating an event, this feature should be clearly indicated on the event page.
 * Notifications: The app should have push notifications that remind users of upcoming events and notify them when new gifts are entered on their list.
