@@ -41,7 +41,7 @@ Cayden, Luis, Hanna, Noura, Matthew
 * Containerization
 * Docker 
 
-**Team Roles**
+**Team Roles:**
 * Cayden 
         Database Engineer
         Backends Engineer
@@ -57,17 +57,17 @@ Cayden, Luis, Hanna, Noura, Matthew
 * Matthew:
 * 	Main Backend Engineer
 
-**In Person Meeting Locations**
-Mardigian Library
-4901 Evergreen Road
-Dearborn, MI 48128, USA
-Engineering Building at UMD
+**********_****In Person Meeting Locations****_**********
+**********_**Mardigian Library**_**********
+**********_**4901 Evergreen Road**_**********
+**********_**Dearborn, MI 48128, USA**_**********
+**********_**Engineering Building at UMD**_**********
 
 
 **Next Steps: **
 
 What the app needs to do: 
-•	Simple and Intuitive Navigation: The app should have a clear and simple navigation structure, with a minimal number of screens and menus.
-•	Anonymity feature: The app should have an anonymity feature that can be turned on or off when creating an event, this feature should be clearly indicated on the event page.
-•	Notifications: The app should have push notifications that remind users of upcoming events and notify them when new gifts are entered on their list.
-•	Gift List: The app should have a gift list feature that allows users to see what others are getting them for a specific event, this list should be updated in real-time as new gifts are entered.
+* Simple and Intuitive Navigation: The app should have a clear and simple navigation structure, with a minimal number of screens and menus.
+* Anonymity feature: The app should have an anonymity feature that can be turned on or off when creating an event, this feature should be clearly indicated on the event page.
+* Notifications: The app should have push notifications that remind users of upcoming events and notify them when new gifts are entered on their list.
+* Gift List: The app should have a gift list feature that allows users to see what others are getting them for a specific event, this list should be updated in real-time as new gifts are entered.
