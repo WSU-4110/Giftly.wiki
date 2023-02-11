@@ -56,7 +56,7 @@ Meeting Goals:
 * Matthew:
 * 	Main Backend Engineer
 
-**********_****In Person Meeting Locations****_**********
+**********_****In Person Meeting Locations:****_**********
 **********_**Mardigian Library**_**********
 **********_**4901 Evergreen Road**_**********
 **********_**Dearborn, MI 48128, USA**_**********
