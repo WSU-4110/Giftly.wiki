@@ -16,6 +16,6 @@ Discuss Jira
 * Created prototype for Gift List page
 * Decided to discontinue use of Jira
 
-**Next Steps: **
+**Next Steps:**
 * Continue to work on individual assignments 
 * Goal to be completed by the end of the week
