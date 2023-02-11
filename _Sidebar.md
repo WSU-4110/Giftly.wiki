@@ -2,7 +2,6 @@
 * [Home](https://github.com/WSU-4110/Giftly/wiki)
 
 # Scrum Meetings
-
 * [Scrum Meeting 1](https://github.com/WSU-4110/Giftly/wiki/Scrum-Meeting-1-on-1.21.23)
 * [Scrum Meeting 2](https://github.com/WSU-4110/Giftly/wiki/Scrum-Meeting-2-on-1.28.23)
 * [Scrum Meeting 3](https://github.com/WSU-4110/Giftly/wiki/Scrum-Meeting-3-on-1.31.23)
