@@ -11,11 +11,11 @@ Meeting Goals:
 •	Review what programming languages to start with
 
 **Action Items:**
-Cayden: Upload sprint and meeting minuets in GitHub, Set up android studio in Java, assist where needed
-Luis: Set up android studio in Java, research code tutorials for “My Giftly” page 
-Hanna: Set up android studio in Java , research code tutorials for “Add Event” page
-Noura: Set up android studio in Java, research code tutorials for front page – signing in with an email and creating a new user
-Matthew: Set up android studio in Java, assist where needed
+* Cayden: Upload sprint and meeting minuets in GitHub, Set up android studio in Java, assist where needed
+* Luis: Set up android studio in Java, research code tutorials for “My Giftly” page 
+* Hanna: Set up android studio in Java , research code tutorials for “Add Event” page
+* Noura: Set up android studio in Java, research code tutorials for front page – signing in with an email and creating a new user
+* Matthew: Set up android studio in Java, assist where needed
 
 **Discussion:**
 •	SRS document looks good and meets requirements. Sprint and meeting minuets in GitHub are all that’s left. Unsure if the rest of the team is authorized to upload these
@@ -24,11 +24,11 @@ Home · WSU-4110/Degree-Door Wiki (github.com)
 •	Researched YouTube tutorials on specific functionalities
 •	Leaning towards using Java 
 •	Wondering if there is possible integration between Jira and GitHub to make assignments and upload code
-•	 
+	 
 
 
-_In Person Meeting Locations_
-Mardigian Library
-4901 Evergreen Road
-Dearborn, MI 48128, USA
-Engineering Building at UMD
+__In Person Meeting Locations__
+_Mardigian Library_
+_4901 Evergreen Road_
+_Dearborn, MI 48128, USA_
+_Engineering Building at UMD_
