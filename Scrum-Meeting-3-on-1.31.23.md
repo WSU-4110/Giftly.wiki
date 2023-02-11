@@ -16,7 +16,7 @@ January 31, 2022
 * Figma UI prototype finished
 * Started UI work and local database
 
-**Next Steps: **
+**Next Steps:**
 * Need to find backend API host and Database host (Firebase, webhost?)
 * Post Luis’s signup prototype to github
 * Finish non-functional UI in JetCompose
