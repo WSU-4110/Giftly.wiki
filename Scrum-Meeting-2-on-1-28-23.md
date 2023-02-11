@@ -1,10 +1,10 @@
 Giftly Meeting Minutes
 January 28, 2022
 
-Attendance: 
+**Attendance: **
 Luis, Hanna, Noura, Matthew
 
-Meeting Goals:
+**Meeting Goals:**
 * Review SRS documents as a team to make sure they met requirements
 * Discuss how to store meeting minutes in GitHub
 * Discuss Jira integration with GitHub
