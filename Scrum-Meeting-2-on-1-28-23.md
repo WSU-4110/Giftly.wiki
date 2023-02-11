@@ -1,7 +1,7 @@
 Giftly Meeting Minutes
 January 28, 2022
 
-**Attendance: **
+**Attendance**
 Luis, Hanna, Noura, Matthew
 
 **Meeting Goals:**
