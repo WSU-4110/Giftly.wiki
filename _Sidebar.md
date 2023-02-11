@@ -1,5 +1,5 @@
 # Home
-[Home](https://github.com/WSU-4110/Giftly/wiki)
+* [Home](https://github.com/WSU-4110/Giftly/wiki)
 
 # Scrum Meetings
 
