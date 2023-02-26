@@ -1,20 +1,20 @@
-Sprint 2 Planning
-_February 25, 2023_
+### Sprint 2 Planning
+__February 25, 2023__
 
-**Attendance:**
+### **Attendance:**
 Everyone
 
-**Meeting Goals:**
+### **Meeting Goals:**
 * Organization methods
 * UI needs
 * Backend needs
 * For every pull request – a code review should be made
 
-**Dates:**
+### **Dates:**
 Sprint Start: 2/25/2023
 Sprint End: 3/07/2023
 
-Capacity: 
+### Capacity: 
 * Midterms may take issues – All
 
 Noura: 
@@ -32,7 +32,7 @@ Noura:
 
 **Summary Reduced Capacity for this sprint**
 
-**Action Items:**
+### **Action Items:**
 
 Matt: 
 * Profile functionality – connecting to UI
@@ -66,8 +66,9 @@ Noura:
 * Implementing gift list screen; items that the user likes
 * Assign issues to Github
 
-**Discussion:**
-UI Needs
+### **Discussion:**
+
+**UI Needs**
 * Font color changes for “display event” screen
 * 2nd attempt; Luis & Noura attempted
 * Implementing lazy grid for the “home” screen - Noura
