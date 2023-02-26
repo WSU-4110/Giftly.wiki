@@ -11,8 +11,8 @@ Everyone
 * For every pull request – a code review should be made
 
 ### **Dates:**
-Sprint Start:2/25/2023
-Sprint End:3/07/2023
+Sprint Start: 2/25/2023
+Sprint End: 3/07/2023
 
 ### Capacity: 
 * Midterms may take issues – All
