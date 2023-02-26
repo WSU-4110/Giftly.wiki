@@ -1,5 +1,5 @@
 ### Sprint 2 Planning
-__February 25, 2023__
+_February 25, 2023_
 
 ### **Attendance:**
 Everyone
