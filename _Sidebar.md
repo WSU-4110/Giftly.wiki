@@ -8,8 +8,8 @@
 * [Scrum Meeting 4](https://github.com/WSU-4110/Giftly/wiki/Scrum-Meeting-4-on-2.5.23)
 * [Scrum Meeting 5 ](https://github.com/WSU-4110/Giftly/wiki/Scrum-Meeting-5-on-2.7.23)
 
-#Sprint Retrospective
-[Sprint 1 Retrospective](https://github.com/WSU-4110/Giftly/wiki/Sprint-1-Retrospective)
+# Sprint Retrospective
+* [Sprint 1 Retrospective](https://github.com/WSU-4110/Giftly/wiki/Sprint-1-Retrospective)
 
-#Sprint Planning
+# Sprint Planning
 * [Sprint 2 Planning](https://github.com/WSU-4110/Giftly/wiki/Sprint-2-Planning)
