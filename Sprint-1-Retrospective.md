@@ -1,5 +1,6 @@
 Giftly Sprint 1 Retrospective
-February 25, 2023
+
+_February 25, 2023_
 
 **Attendance:** Everyone
 
