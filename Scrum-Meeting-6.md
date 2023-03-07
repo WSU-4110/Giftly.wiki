@@ -1,0 +1,64 @@
+Giftly Meeting Minutes
+March 7, 2022
+Attendance: Cayden, Luis, Hanna, Noura, Matthew
+Absent: N/A
+Meeting Goals:
+•	Upcoming deadlines
+•	Design assignments
+
+Discussion:
+•	Deadlines:
+o	Sprint 2: March 21, 2023
+	60% of project should be done by Sprint 2
+o	Sprint 3 (last day of lab): April 18, 2023
+o	Last day of lecture April 24th
+	Anything done after the 24th will not count
+•	Design assignments:
+o	Luis: Sign up/log in Functionality
+o	Cayden: FR14 – Store User Information 
+o	Noura: Themes Functionality
+o	Hannah: View Event Details
+o	Matt: Viewing Participant Profile
+
+Scrum Meeting
+•	Cayden:
+o	Have done
+	Nothing
+o	Plan on: 
+	Create event into front end
+	Join Event Info Front End
+	Input Sanitization
+o	Needed to wait for pull req. to be approved.
+o	Need pop-up UI for join event to add it to the screen.
+•	Noura:
+o	Have done:
+	Was working on the Gift List page not realizing; Matt worked on this.
+	Next step is to clean up what was already implemented.
+	Did not get as much done due to Midterm week
+o	Plan on:
+	Clean up what’s already implemented in the Gift List page
+	Begin messing with the grid layout
+o	Any issues:
+	Confirming that Java is required to implement the grid layout
+•	Luis:
+o	Have done
+	Nothing
+o	Plan on
+	Work on the font size
+	Work on the layout setting
+o	Any issues
+	Will need to figure out how to include multiple designs
+•	Matt:
+o	Have done:	
+	Nothing
+o	Plan On:
+	Profile Functionality
+	Profile Settings
+o	Any Issues
+	Debugging
+Next Steps: 
+•	Research into creating a pop up for joining event on the main screen
+•	Continue to work on individual assignments 
+•	Goal to be completed by spring break
+
+
