@@ -62,7 +62,7 @@ Profile Functionality
 * Any Issues
 * Debugging
 
-**Next Steps: **
+**Next Steps:**
 * Research into creating a pop up for joining event on the main screen
 * Continue to work on individual assignments 
 * Goal to be completed by spring break
