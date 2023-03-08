@@ -1,7 +1,11 @@
 **Giftly Meeting Minutes**
 **March 7, 2022**
-**Attendance:** Cayden, Luis, Hanna, Noura, Matthew
-**Absent:** N/A
+
+**Attendance:** 
+Cayden, Luis, Hanna, Noura, Matthew
+
+**Absent:** 
+N/A
 
 **Meeting Goals:**
 * Upcoming deadlines
