@@ -4,10 +4,10 @@
 **Attendance:** 
 Cayden, Luis, Hanna, Noura, Matthew
 
-**Absent:** 
+**Absent:**
 N/A
 
-**Meeting Goals:**
+### Meeting Goals:
 * Upcoming deadlines
 * Design assignments
 
