@@ -21,9 +21,9 @@ Discussion:
          * Hannah: View Event Details
          * Matt: Viewing Participant Profile
 
-**Scrum Meeting**
+### Scrum Meeting
 **Cayden:**
-Have done
+* Have done
 Nothing
 Plan on: 
 * Create event into front end
@@ -57,7 +57,8 @@ Profile Functionality
 * Profile Settings
 * Any Issues
 * Debugging
-Next Steps: 
+
+**Next Steps: **
 * Research into creating a pop up for joining event on the main screen
 * Continue to work on individual assignments 
 * Goal to be completed by spring break
