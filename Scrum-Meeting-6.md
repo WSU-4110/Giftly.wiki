@@ -12,7 +12,7 @@ N/A
 * Design assignments
 
 **Discussion:**
-**Deadlines:**
+Deadlines:
      * Sprint 2: March 21, 2023
      * 60% of project should be done by Sprint 2
      * Sprint 3 (last day of lab): April 18, 2023
