@@ -13,17 +13,17 @@ N/A
 
 **Discussion:**
 Deadlines:
-     * Sprint 2: March 21, 2023
-     * 60% of project should be done by Sprint 2
-     * Sprint 3 (last day of lab): April 18, 2023
-     * Last day of lecture April 24th
-     * Anything done after the 24th will not count
-     * Design assignments:
-         * Luis: Sign up/log in Functionality
-         * Cayden: FR14 – Store User Information 
-         * Noura: Themes Functionality
-         * Hannah: View Event Details
-         * Matt: Viewing Participant Profile
+  * Sprint 2: March 21, 2023
+  * 60% of project should be done by Sprint 2
+  * Sprint 3 (last day of lab): April 18, 2023
+  * Last day of lecture April 24th
+  * Anything done after the 24th will not count
+  * Design assignments:
+  * Luis: Sign up/log in Functionality
+  * Cayden: FR14 – Store User Information 
+  * Noura: Themes Functionality
+  * Hannah: View Event Details
+  * Matt: Viewing Participant Profile
 
 **Scrum Meeting**
 **Cayden:**
