@@ -16,7 +16,8 @@ Cayden, Luis, Hanna, Noura, Matthew
         * Last day of lecture April 24th
         * Anything done after the 24th will not count
 
-**Design assignments**
+*Design assignments
+
 	* Luis: Sign up/log in Functionality
 	* Cayden: FR14 – Store User Information 
 	* Noura: Themes Functionality
@@ -32,7 +33,6 @@ Cayden, Luis, Hanna, Noura, Matthew
 	    * Continuing map implementation
 	    * Finalize constraint modifications on display event page
 * Cayden:
-        * Have done
 	* Plan on: 
 	    * Input Sanitization
 	
