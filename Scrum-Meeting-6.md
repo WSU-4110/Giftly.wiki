@@ -8,8 +8,8 @@ Cayden, Luis, Hanna, Noura, Matthew
 N/A
 
 **Meeting Goals:**
-* Upcoming deadlines
-* Design assignments
+Upcoming deadlines
+Design assignments
 
 **Discussion:**
 Deadlines:
