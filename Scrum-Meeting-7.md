@@ -1,12 +1,12 @@
-Giftly Meeting Minutes
+## Giftly Meeting Minutes
 March 19, 2022
-Attendance: Cayden, Luis, Hanna, Noura, Matthew
+## Attendance: Cayden, Luis, Hanna, Noura, Matthew
 Absent: N/A
 Meeting Goals:
-•	Upcoming deadlines
+* Upcoming deadlines
 
-Discussion:
-•	Deadlines:
+## Discussion:
+* Deadlines:
 	Sprint 2: March 21, 2023
 	60% of project should be done by Sprint 2
 	Sprint 3 (last day of lab): April 18, 2023
