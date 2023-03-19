@@ -1,8 +1,9 @@
 Giftly Meeting Minutes
 March 19, 2022
 
-**Attendance:** Cayden, Luis, Hanna, Noura, Matthew
-Absent: N/A
+**Attendance:** 
+Cayden, Luis, Hanna, Noura, Matthew
+
 
 **Meeting Goals:**
 * Upcoming deadlines
