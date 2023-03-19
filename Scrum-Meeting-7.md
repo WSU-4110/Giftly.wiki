@@ -26,7 +26,7 @@ Cayden, Luis, Hanna, Noura, Matthew
 
 **Scrum Meeting**
 
-*Hannah:
+* Hannah:
 	* Have done:
 	    * Map on view event
 	* Plan on: 
