@@ -45,8 +45,6 @@ Cayden, Luis, Hanna, Noura, Matthew
 	    * Clean up what’s already implemented in the Gift List page
 	    * Popup in home screen: enter event ID – pass it to JoinEventRequest:
 	    * Giftly.client.JoinEvent(text)
-* 	Any issues:
-	    * Jetpack compose grid layout
 
 * Luis:
 	* Have done
