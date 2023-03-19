@@ -7,17 +7,17 @@ Meeting Goals:
 
 Discussion:
 •	Deadlines:
-o	Sprint 2: March 21, 2023
-	60% of project should be done by Sprint 2
-o	Sprint 3 (last day of lab): April 18, 2023
-o	Last day of lecture April 24th
-	Anything done after the 24th will not count
+	Sprint 2: March 21, 2023
+	60% of project should be done by Sprint 2
+	Sprint 3 (last day of lab): April 18, 2023
+	Last day of lecture April 24th
+	Anything done after the 24th will not count
 •	Design assignments:
-o	Luis: Sign up/log in Functionality
-o	Cayden: FR14 – Store User Information 
-o	Noura: Themes Functionality
-o	Hannah: View Event Details
-o	Matt: Viewing Participant Profile
+	Luis: Sign up/log in Functionality
+	Cayden: FR14 – Store User Information 
+	Noura: Themes Functionality
+	Hannah: View Event Details
+	Matt: Viewing Participant Profile
 
 Scrum Meeting
 
