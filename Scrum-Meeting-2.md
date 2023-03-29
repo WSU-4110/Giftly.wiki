@@ -25,6 +25,7 @@ Luis, Hanna, Noura, Matthew
 * Leaning towards using Java 
 * Wondering if there is possible integration between Jira and GitHub to make assignments and upload code
 	 
+![image](https://user-images.githubusercontent.com/102257192/228618564-710ed1c5-2706-4277-b636-9a50339280aa.png)
 
 
 __In Person Meeting Locations:__
