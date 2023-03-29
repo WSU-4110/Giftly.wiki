@@ -18,7 +18,7 @@ Cayden, Luis, Hanna, Noura, Matthew
         * Anything done after the 24th will not count
 
 
-*Project Rubric:
+* Project Rubric:
         * Bug Repo – Use bug flag in github repo
         * Build Requirements – Done during CI Assignment
         * Readme – Need to review
