@@ -13,7 +13,8 @@ Cayden, Luis, Hanna, Noura, Matthew
 * Deadlines:
         * Sprint 3 (last day of lab): April 18, 2023
         * Last pull req April 15
-        * Github repo (Readme, Build instructions, etc) due by April 24th
+        * Github repo due by April 24th
+          * Readme, Build instructions, etc
         * Last day of lecture April 24th
         * Anything done after the 24th will not count
 
