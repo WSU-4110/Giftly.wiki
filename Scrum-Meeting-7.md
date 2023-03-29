@@ -14,7 +14,7 @@ February 14, 2022
 
 **Action Items:**
 * Use Stories
-	* Cade: 
+	* Cade: Additional database hookup
 	* Luis: Sign in/Create Account
 	* Hannah: Create an Event
 	* Noura: Gift Sign Up
