@@ -16,3 +16,4 @@
 
 # Sprint Planning
 * [Sprint 2 Planning](https://github.com/WSU-4110/Giftly/wiki/Sprint-2-Planning)
+* [Sprint 3 Planning](https://github.com/WSU-4110/Giftly/wiki/Sprint-3-Planning)
