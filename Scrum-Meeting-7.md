@@ -1,0 +1,20 @@
+Giftly Meeting Minutes
+February 14, 2022
+
+**Attendance:** Everyone
+
+**Meeting Goals:**
+* Finish Use Case Diagram
+* Assign Specific functionalities to all team members.
+
+
+**Discussion:**
+* Finish backend functions (Create Event(Event Object), Join Event(Event ID), Update/Create Profile(User Object), Set Gift Option for User(TargetUserID, GiftsText))
+* Help Noura With Lazy Columns
+
+**Action Items:**
+* Use Stories
+	* Cade: 
+	* Luis: Sign in/Create Account
+	* Hannah: Create an Event
+	* Noura: Gift Sign Up
