@@ -54,7 +54,6 @@ Cayden, Luis, Hanna, Noura, Matthew
         * Plan on:
             * Working on the font size
             * Working on the layout setting
-        
         * Any issues:
             * Will need to figure out how to include multiple designs
 * Matt:
@@ -63,7 +62,6 @@ Cayden, Luis, Hanna, Noura, Matthew
         * Plan on:
             * Profile functionality
             * Profile settings
-        
         * Any issues:
             * Debugging
 
