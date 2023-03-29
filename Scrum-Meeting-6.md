@@ -4,9 +4,9 @@ February 12, 2023
 Attendance: Everyone
 
 **Meeting Goals:**
-Discuss Current Contributions
-Assign Backend Functions
-Discuss Use Case Diagram
+* Discuss Current Contributions
+* Assign Backend Functions
+* Discuss Use Case Diagram
 
 **Discussion:**
 * Use case Diagram:
