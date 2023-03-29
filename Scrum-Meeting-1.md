@@ -1,4 +1,5 @@
 Giftly Meeting Minutes
+
 _January 21, 2022_
 
 **Attendance:**
