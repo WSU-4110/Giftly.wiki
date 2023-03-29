@@ -1,5 +1,6 @@
 Giftly Meeting Minutes
-March 7, 2022
+
+_March 7, 2022_
 
 **Attendance:** 
 Cayden, Luis, Hanna, Noura, Matthew
