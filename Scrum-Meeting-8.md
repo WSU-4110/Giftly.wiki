@@ -18,7 +18,6 @@ Cayden, Luis, Hanna, Noura, Matthew
         * Anything done after the 24th will not count
 
 * Design assignments
-
 	* Luis: Sign up/log in Functionality
 	* Cayden: FR14 – Store User Information 
 	* Noura: Themes Functionality
