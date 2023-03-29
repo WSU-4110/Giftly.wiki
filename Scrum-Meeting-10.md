@@ -11,12 +11,12 @@ Cayden, Luis, Hanna, Noura, Matthew
 
 **Discussion:**
 * Deadlines:
+	* Sprint 2: March 21, 2023
+        * 60% of project should be done by Sprint 2
         * Sprint 3 (last day of lab): April 18, 2023
-        * Last pull req April 15
-        * Github repo due by April 24th
-        * Readme, Build instructions, etc
         * Last day of lecture April 24th
         * Anything done after the 24th will not count
+
 
 * Project Rubric:
         * Bug Repo – Use bug flag in github repo
