@@ -1,5 +1,6 @@
 Giftly Meeting Minutes
-February 12, 2023
+
+_February 12, 2023_
 
 Attendance: Everyone
 
