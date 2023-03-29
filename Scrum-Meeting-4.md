@@ -1,5 +1,6 @@
 Giftly Meeting Minutes
-February 5, 2022
+
+_February 5, 2022_
 
 **Attendance:** Cayden, Luis, Hanna, Noura, Matthew
 
