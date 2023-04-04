@@ -10,4 +10,4 @@ Giftly Members:
 * Hanna
 * Matt
 
-Technology stack used to develop the application: 
+![image](https://user-images.githubusercontent.com/102257192/229675770-44a8218d-4848-4f16-9d10-5d731e9ae9ed.png)
