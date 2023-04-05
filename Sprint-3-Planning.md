@@ -42,7 +42,7 @@ Cayden:
 
 Luis: 
 * Settings Screen Implementation
-	* Layout – switch between List/Grid view
+	* Layout – settings screen functionality
 	* Have HomeScreen call interface: ListBuilder
 	* Implement GridBuilder
 	* Implement ColumnBuilder
@@ -61,6 +61,7 @@ Hannah:
 
 Noura:
 * Grid Layout Button Width changes with title
+* Layout - switch between List/Grid view. Create linear layout
 * UI Flow for viewing participant profile
 	* Add Button for viewing participant profile on viewGiftList Screen
 	* View Participant Profile Screen
