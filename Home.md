@@ -10,4 +10,4 @@ Giftly Members:
 * Hanna
 * Matt
 
-# ![image](https://user-images.githubusercontent.com/102257192/230143338-adff8654-587b-438e-8b7b-36bdbf284e4b.png)
+![image](https://user-images.githubusercontent.com/102257192/230143545-c0940563-ef96-4be1-8294-dcfc85d6e9fd.png)
