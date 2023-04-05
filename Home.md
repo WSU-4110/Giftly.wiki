@@ -9,5 +9,6 @@ Giftly Members:
 * Noura
 * Hanna
 * Matt
+![Screenshot 2023-04-05 122753](https://user-images.githubusercontent.com/102257192/230144471-78f8c731-e1a9-4b59-8b11-998899741ddb.png)
 
-![Screenshot 2023-04-05 122318](https://user-images.githubusercontent.com/102257192/230144001-f401aaf7-df70-4b5b-89cb-6c03f21942df.png)
+
