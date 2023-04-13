@@ -1,6 +1,6 @@
 Giftly Meeting Minutes
 
-_January 21, 2022_
+_January 21, 2023_
 
 **Attendance:**
 Cayden, Luis, Hanna, Noura, Matthew
