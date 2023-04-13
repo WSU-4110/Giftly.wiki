@@ -1,6 +1,6 @@
 Giftly Meeting Minutes
 
-_February 14, 2022_
+_February 14, 2023_
 
 **Attendance:** Everyone
 
