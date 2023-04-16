@@ -15,6 +15,7 @@
 * [Scrum Meeting 11 ](https://github.com/WSU-4110/Giftly/wiki/Scrum-Meeting-11)
 * [Scrum Meeting 12 ](https://github.com/WSU-4110/Giftly/wiki/Scrum-Meeting-12)
 * [Scrum Meeting 13 ](https://github.com/WSU-4110/Giftly/wiki/Scrum-Meeting-13)
+* [Scrum Meeting 14 ](https://github.com/WSU-4110/Giftly/wiki/Scrum-Meeting-14)
 
 # Sprint Retrospective
 * [Sprint 1 Retrospective](https://github.com/WSU-4110/Giftly/wiki/Sprint-1-Retrospective)
