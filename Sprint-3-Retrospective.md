@@ -22,15 +22,15 @@ _April 20, 2023_
 * Invite User with Code
 
 * Bugs:
-* Font Sizing on Buttons
-* UI Responsiveness
-* Even Screen Not updating
-* Profile Image doesn’t crop correctly
-* Sign in Crash with invalid inputs
+     * Font Sizing on Buttons
+     * UI Responsiveness
+     * Even Screen Not updating
+     * Profile Image doesn’t crop correctly
+     * Sign in Crash with invalid inputs
 
 * SRs:
-* FD: 6, 7ish
-* NR: 1, 2, 3, 4, 5
+     * FD: 6, 7ish
+     * NR: 1, 2, 3, 4, 5
 
 
 **Planning Forward:**
