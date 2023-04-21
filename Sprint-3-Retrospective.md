@@ -13,13 +13,13 @@ _April 20, 2023_
 
 **Issues completed:**
 * Additional Features:
-* Multiple Event Type Refactor
-* Event Location
-* Google maps link
-* Layout Settings
-* Transitioned from deprecated Picasso Map Rendering library
-* Leave Event Functionality
-* Invite User with Code
+     * Multiple Event Type Refactor
+     * Event Location
+     * Google maps link
+     * Layout Settings
+     * Transitioned from deprecated Picasso Map Rendering library
+     * Leave Event Functionality
+     * Invite User with Code
 
 * Bugs:
      * Font Sizing on Buttons
