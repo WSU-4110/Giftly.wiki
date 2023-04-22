@@ -63,7 +63,7 @@ Cayden, Luis, Hanna, Noura, Matthew
             * Debugging
 * Hannah:
 	* Have done:
-	    * Map on view event
+	    * Designed map UI plan for display event page, and was able to pull map up using mapbox API.
         * Plan on:
             * Continuing map implementation
             * Finalize constraint modifications on display event page
