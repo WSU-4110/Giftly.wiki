@@ -65,6 +65,14 @@ Cayden, Luis, Hanna, Noura, Matthew
         * Any issues:
             * Debugging
 
+* Hanna:
+	* Have done:
+	    * Updated constraints on pages on elements missing them
+        * Plan on:
+            * Working on unfinished items from previous sprint
+        * Any issues:
+            * Debugging
+
 * Next Steps: 
 	* Continue to work on individual assignments 
         * Research into creating a pop up for joining event on the main screen
