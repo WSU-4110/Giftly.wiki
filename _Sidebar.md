@@ -23,6 +23,6 @@
 * [Sprint 3 Retrospective](https://github.com/WSU-4110/Giftly/wiki/Sprint-3-Retrospective)
 
 # Sprint Planning
-* [Sprint 1 Planning]
+* [Sprint 1 Planning](https://github.com/WSU-4110/Giftly/wiki/Sprint-1-Planning)
 * [Sprint 2 Planning](https://github.com/WSU-4110/Giftly/wiki/Sprint-2-Planning)
 * [Sprint 3 Planning](https://github.com/WSU-4110/Giftly/wiki/Sprint-3-Planning)
