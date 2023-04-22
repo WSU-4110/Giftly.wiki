@@ -1,6 +1,8 @@
 # Home
 * [Home](https://github.com/WSU-4110/Giftly/wiki)
 
+# Software Requirements Specification (SRS)
+
 # Scrum Meetings
 * [Scrum Meeting 1](https://github.com/WSU-4110/Giftly/wiki/Scrum-Meeting-1)
 * [Scrum Meeting 2](https://github.com/WSU-4110/Giftly/wiki/Scrum-Meeting-2)
