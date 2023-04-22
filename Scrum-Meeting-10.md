@@ -67,6 +67,8 @@ Cayden, Luis, Hanna, Noura, Matthew
         * Plan on:
             * Continuing map implementation
             * Finalize constraint modifications on display event page
+        * Any issues:
+            * Figuring out how to update map. Unable to use Google API due to cost.
 
 
 * Next Steps: 
