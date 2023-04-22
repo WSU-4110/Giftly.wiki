@@ -5,8 +5,8 @@ _February 5, 2023_
 Everyone
 
 ### **Meeting Goals:**
-*Initialize vision of the product 
-*Functional tech-stack - setup  
+* Initialize vision of the product 
+* Functional tech-stack - setup  
 
 ### **Dates:**
 Sprint Start: 2/5/2023 
