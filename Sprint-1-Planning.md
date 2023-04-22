@@ -1,4 +1,4 @@
-###Sprint 1 Planning 
+### Sprint 1 Planning 
 _February 5, 2023_ 
 
 ### **Attendance:**
