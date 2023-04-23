@@ -55,17 +55,16 @@ Cayden, Luis, Hanna, Noura, Matthew
             * Debugging
         * Any issues:
             * N/A
-* Hannah:
+* Hanna:
 	* Have done:
-	    * Created pull request for clickable map feature. Ready to submit pull request for retrieving lat/long from firebase.
-            * Need to finalize autofill feature (because I need to confirm how I will be saving it). Working on Secret Santa UI.
+	    * Completed clickable map feature.
+            * Figured out how to retrieve coordinates from string using API.
+            * Added location functionality to page, able to write to and read location from database.
+            * Changed mapviewer from picasso to Glide.
         * Plan on:
-            * Finalizing autofill feature, and should be able to submit pull request for autofill and retrieving lat/long when autofill is finalized. 
-            * Continue to work on Secret Santa, but need team’s approval on design. 
-            * Finalize constraint modifications on display event page
+            * Continue to work on autofill API. Will try to get it to work.
         * Any issues:
-            * API for autofill was not “working” as planned, but working on it currently. Cannot view events for testing, 
-            * Will need access to a test event to complete testing.
+            * Still having issues with Autofill API. Textbox appearing at top of page instead of where it should be.
 
 
 * Next Steps: 
