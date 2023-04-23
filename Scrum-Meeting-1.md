@@ -48,7 +48,7 @@ Cayden, Luis, Hanna, Noura, Matthew
 * Luis:
 	Front End Engineer
 	Back End Flex
-* Hannah:
+* Hanna:
 	UI Design
 	Front End-
 * Noura:
