@@ -61,7 +61,7 @@ Cayden, Luis, Hanna, Noura, Matthew
             * Meeting with Cayden regarding backend code
         * Any issues:
             * Debugging
-* Hannah:
+* Hanna:
 	* Have done:
 	    * Designed map UI plan for display event page, and was able to pull map up using mapbox API.
         * Plan on:
