@@ -68,13 +68,15 @@ Cayden, Luis, Hanna, Noura, Matthew
             * Unsure at this time
         * Any issues:
             * Debugging
-* Hannah:
+* Hanna:
 	* Have done:
-	    * Started working on code for saving long/lat values and use 
+	    * Started working on code for saving long/lat values
+            * Made each page scrollable for pages that have displays longer than screen size  
+            * Made minor fixes to XML code
         * Plan on:
-            * Continuing map implementation
-            * Finalize constraint modifications on display event page
-
+            * Focus on implementing location features, and looking into geocoding and how it works.
+        * Any issues:
+            * How to gather coordinates for mapping feature. 
 
 * Next Steps: 
 	* Continue to work on individual assignments
