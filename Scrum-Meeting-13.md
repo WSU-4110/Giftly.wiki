@@ -55,7 +55,7 @@ Cayden, Luis, Hanna, Noura, Matthew
             * Meeting with Cayden regarding backend code
         * Any issues:
             * Debugging
-* Hannah:
+* Hanna:
 	* Have done:
 	    * Created pull request for clickable map feature. Ready to submit pull request for retrieving lat/long from firebase.
             * Need to finalize autofill feature (because I need to confirm how I will be saving it). Working on Secret Santa UI.
