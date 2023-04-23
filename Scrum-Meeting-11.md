@@ -75,6 +75,9 @@ Cayden, Luis, Hanna, Noura, Matthew
             * Made minor fixes to XML code
         * Plan on:
             * Focus on implementing location features, and looking into geocoding and how it works.
+            * Work on clickable map feature.
+            * Continue to work on retrieving lat/long values from database
+
         * Any issues:
             * How to gather coordinates for mapping feature. 
 
