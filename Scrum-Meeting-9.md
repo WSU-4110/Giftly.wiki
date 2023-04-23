@@ -22,12 +22,12 @@ Cayden, Luis, Hanna, Noura, Matthew
 	* Luis: Sign up/log in Functionality
 	* Cayden: FR14 – Store User Information 
 	* Noura: Themes Functionality
-	* Hannah: View Event Details
+	* Hanna: View Event Details
 	* Matt: Viewing Participant Profile
 
 **Scrum Meeting**
 
-* Hannah:
+* Hanna:
 	* Have done:
 	    * Map on view event
 	* Plan on: 
