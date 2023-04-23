@@ -56,7 +56,7 @@ Cayden, Luis, Hanna, Noura, Matthew
             * Meeting with Cayden regarding backend code
         * Any issues:
             * Debugging
-* Hannah:
+* Hanna:
 	* Have done:
 	    * Map on view event
         * Plan on:
