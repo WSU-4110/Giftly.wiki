@@ -17,5 +17,5 @@ _February 14, 2023_
 * Use Stories
 	* Cade: Additional database hookup
 	* Luis: Sign in/Create Account
-	* Hannah: Create an Event
+	* Hanna: Create an Event
 	* Noura: Gift Sign Up
